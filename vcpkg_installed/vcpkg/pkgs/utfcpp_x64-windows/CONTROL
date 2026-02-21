@@ -1,0 +1,7 @@
+Package: utfcpp
+Version: 4.0.6
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: b83b3813564539813aa5dcb17c423e271591b25ecab50ca72c7334fa76516f06
+Description: UTF-8 with C++ in a Portable Way

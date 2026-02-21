@@ -1,0 +1,67 @@
+Package: vcpkg-cmake-config
+Version: 2024-05-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 0b77bc3b7c388c44bcb9aefc267ecc95866098169e4c8d73013262a09aee0b0b
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2024-04-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 373c7550bd1e238fc3c8fddc1d9cfb9e90bec37da335694f855016876887b5bd
+Status: install ok installed
+
+Package: sqlite3
+Version: 3.50.4
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 37a258ae636026a83a0e2c3d6b061850516662d15f08db4d2745c9ad9e06efb0
+Description: SQLite is a software library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine.
+Default-Features: json1
+Status: install ok installed
+
+Package: sqlite3
+Feature: json1
+Architecture: x64-windows
+Multi-Arch: same
+Description: Enable JSON functionality for sqlite3
+Status: install ok installed
+
+Package: sqlite-orm
+Version: 1.9.1
+Depends: sqlite3, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: c7a000020269b562069d62d12fe1efcc5af16cede21fe6a41eb14335cf2551f0
+Description: SQLite ORM light header only library for modern C++
+Status: install ok installed
+
+Package: zlib
+Version: 1.3.1
+Depends: vcpkg-cmake
+Architecture: x64-windows
+Multi-Arch: same
+Abi: f66315a3b2a2470d54f721b90b8fa4a24a352eb7a2b538061a54a774de4070f5
+Description: A compression library
+Status: install ok installed
+
+Package: utfcpp
+Version: 4.0.6
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: b83b3813564539813aa5dcb17c423e271591b25ecab50ca72c7334fa76516f06
+Description: UTF-8 with C++ in a Portable Way
+Status: install ok installed
+
+Package: taglib
+Version: 2.0.2
+Depends: utfcpp, vcpkg-cmake, vcpkg-cmake-config, zlib
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 4edfaaa59b0e6e9832e03e5f13630b5efb134304c594695ab38e50fec4cd432c
+Description: TagLib Audio Meta-Data Library
+Status: install ok installed
+
